@@ -10,11 +10,12 @@ const nextConfig: NextConfig = {
     ],
   },
   async rewrites() {
+    const wpUrl = process.env.NEXT_PUBLIC_WP_URL;
+    if (!wpUrl) return [];
     return [
-      // Proxy Gravity Forms submissions to WordPress
       {
         source: "/api/gf/:path*",
-        destination: `${process.env.NEXT_PUBLIC_WP_URL}/wp-json/gf/v2/:path*`,
+        destination: `${wpUrl}/wp-json/gf/v2/:path*`,
       },
     ];
   },
