@@ -77,6 +77,75 @@ const FLEXIBLE_CONTENT_FRAGMENT = gql`
         }
         theme
       }
+      ... on Page_Flexiblecontent_Components_BlockProjectGrid {
+        fieldGroupName
+        heading
+        subheading
+        projects {
+          title
+          description
+          image {
+            sourceUrl
+            altText
+            mediaDetails {
+              width
+              height
+            }
+          }
+          url
+          tags {
+            tag
+          }
+        }
+        columns
+      }
+      ... on Page_Flexiblecontent_Components_BlockTeam {
+        fieldGroupName
+        heading
+        members {
+          name
+          role
+          photo {
+            sourceUrl
+            altText
+            mediaDetails {
+              width
+              height
+            }
+          }
+          bio
+        }
+      }
+      ... on Page_Flexiblecontent_Components_BlockServices {
+        fieldGroupName
+        heading
+        subheading
+        services {
+          title
+          description
+          icon
+        }
+        theme
+      }
+      ... on Page_Flexiblecontent_Components_BlockTestimonials {
+        fieldGroupName
+        heading
+        testimonials {
+          quote
+          author
+          role
+        }
+      }
+      ... on Page_Flexiblecontent_Components_BlockContactInfo {
+        fieldGroupName
+        heading
+        text
+        email
+        phone
+        address
+        formId
+        theme
+      }
     }
   }
 `;

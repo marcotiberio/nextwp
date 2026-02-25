@@ -6,6 +6,11 @@ import { BlockAccordion } from "@/components/BlockAccordion";
 import { BlockButtons } from "@/components/BlockButtons";
 import { BlockSpacer } from "@/components/BlockSpacer";
 import { BlockVideoHeader } from "@/components/BlockVideoHeader";
+import { BlockProjectGrid } from "@/components/BlockProjectGrid";
+import { BlockTeam } from "@/components/BlockTeam";
+import { BlockServices } from "@/components/BlockServices";
+import { BlockTestimonials } from "@/components/BlockTestimonials";
+import { BlockContactInfo } from "@/components/BlockContactInfo";
 
 /**
  * Component map — mirrors the Flynt component registration pattern.
@@ -21,6 +26,11 @@ const COMPONENT_MAP: Record<string, React.ComponentType<any>> = {
   page_Flexiblecontent_Components_BlockButtons: BlockButtons,
   page_Flexiblecontent_Components_BlockSpacer: BlockSpacer,
   page_Flexiblecontent_Components_BlockVideoHeader: BlockVideoHeader,
+  page_Flexiblecontent_Components_BlockProjectGrid: BlockProjectGrid,
+  page_Flexiblecontent_Components_BlockTeam: BlockTeam,
+  page_Flexiblecontent_Components_BlockServices: BlockServices,
+  page_Flexiblecontent_Components_BlockTestimonials: BlockTestimonials,
+  page_Flexiblecontent_Components_BlockContactInfo: BlockContactInfo,
 };
 
 interface FlexibleContentProps {

@@ -79,7 +79,12 @@ export type FlexibleComponent =
   | BlockAccordionData
   | BlockButtonsData
   | BlockSpacerData
-  | BlockVideoHeaderData;
+  | BlockVideoHeaderData
+  | BlockProjectGridData
+  | BlockTeamData
+  | BlockServicesData
+  | BlockTestimonialsData
+  | BlockContactInfoData;
 
 export interface HeroImageData {
   fieldGroupName: "page_Flexiblecontent_Components_HeroImage";
@@ -127,6 +132,64 @@ export interface BlockVideoHeaderData {
   heading: string;
   videoUrl: string;
   posterImage?: WPImage;
+  theme?: "light" | "dark";
+}
+
+export interface BlockProjectGridData {
+  fieldGroupName: "page_Flexiblecontent_Components_BlockProjectGrid";
+  heading?: string;
+  subheading?: string;
+  projects: {
+    title: string;
+    description?: string;
+    image: WPImage;
+    url?: string;
+    tags?: { tag: string }[];
+  }[];
+  columns?: "2" | "3";
+}
+
+export interface BlockTeamData {
+  fieldGroupName: "page_Flexiblecontent_Components_BlockTeam";
+  heading?: string;
+  members: {
+    name: string;
+    role?: string;
+    photo: WPImage;
+    bio?: string;
+  }[];
+}
+
+export interface BlockServicesData {
+  fieldGroupName: "page_Flexiblecontent_Components_BlockServices";
+  heading?: string;
+  subheading?: string;
+  services: {
+    title: string;
+    description: string;
+    icon?: string;
+  }[];
+  theme?: "light" | "dark";
+}
+
+export interface BlockTestimonialsData {
+  fieldGroupName: "page_Flexiblecontent_Components_BlockTestimonials";
+  heading?: string;
+  testimonials: {
+    quote: string;
+    author: string;
+    role?: string;
+  }[];
+}
+
+export interface BlockContactInfoData {
+  fieldGroupName: "page_Flexiblecontent_Components_BlockContactInfo";
+  heading?: string;
+  text?: string;
+  email?: string;
+  phone?: string;
+  address?: string;
+  formId?: number;
   theme?: "light" | "dark";
 }
 
