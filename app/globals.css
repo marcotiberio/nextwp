@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --------------------------------------------------------------------------
+   Base styles — ported from Flynt boilerplate design tokens
+   -------------------------------------------------------------------------- */
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-black bg-white;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold leading-tight;
+  }
+  h1 { @apply text-4xl tablet:text-5xl desktop:text-6xl; }
+  h2 { @apply text-3xl tablet:text-4xl desktop:text-5xl; }
+  h3 { @apply text-2xl tablet:text-3xl; }
+  h4 { @apply text-xl tablet:text-2xl; }
+  h5 { @apply text-lg; }
+  h6 { @apply text-base; }
+
+  /* Links */
+  a {
+    @apply text-blue transition-colors hover:text-blueDark;
+  }
+
+  /* Images */
+  img {
+    @apply max-w-full h-auto;
+  }
+
+  /* Selection */
+  ::selection {
+    @apply bg-blue text-white;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Component utilities
+   -------------------------------------------------------------------------- */
+
+@layer components {
+  .container-default {
+    @apply mx-auto w-full max-w-[1920px] px-sm desktop:px-md;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center rounded-button bg-blue px-md py-xs text-sm font-medium text-white transition-colors hover:bg-blueDark;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center rounded-button border border-black bg-transparent px-md py-xs text-sm font-medium text-black transition-colors hover:bg-black hover:text-white;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Prose overrides for WYSIWYG content from WordPress
+   -------------------------------------------------------------------------- */
+
+@layer utilities {
+  .prose a {
+    @apply text-blue underline hover:text-blueDark;
+  }
+
+  .prose img {
+    @apply rounded-image;
+  }
+
+  .prose-invert a {
+    @apply text-blue hover:text-white;
+  }
+}
