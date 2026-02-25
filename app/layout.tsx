@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 
 import { fetchWP } from "@/lib/wordpress/client";
@@ -9,12 +8,6 @@ import type { WPMenu, WPMenuItem } from "@/lib/wordpress/types";
 import { NavigationMain } from "@/components/NavigationMain";
 import { NavigationFooter } from "@/components/NavigationFooter";
 import { CookieConsent } from "@/components/CookieConsent";
-
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-inter",
-});
 
 export const metadata: Metadata = {
   title: {
@@ -47,7 +40,7 @@ export default async function RootLayout({
   ]);
 
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en">
       <body className="flex min-h-screen flex-col">
         <NavigationMain items={headerItems} />
 
